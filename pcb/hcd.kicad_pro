@@ -514,7 +514,68 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 6
+        "wire_width": 12
+      },
+      {
+        "line_style": 0,
+        "name": "3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgb(0, 0, 255)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "line_style": 0,
+        "name": "3V3A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(0, 255, 255)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "line_style": 0,
+        "name": "5V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgb(255, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "line_style": 0,
+        "name": "BAT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(255, 153, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "line_style": 0,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgb(0, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "name": "SCL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(255, 0, 255)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "name": "SDA",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(132, 0, 132)",
+        "tuning_profile": "",
+        "wire_width": 12
       }
     ],
     "meta": {
@@ -522,7 +583,40 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GROUND"
+      },
+      {
+        "netclass": "BAT",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "3V3A",
+        "pattern": "+3.3VA"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "SDA",
+        "pattern": "/SDA*"
+      },
+      {
+        "netclass": "SCL",
+        "pattern": "/SCL*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -632,7 +726,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 2,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -665,7 +759,7 @@
         "uuid": "19ecfbce-0bc8-4224-9b2c-a6bbe2fe3f3f"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1,#PWR6-18,IC1,SW4,U1",
     "variants": []
   },
   "sheets": [
