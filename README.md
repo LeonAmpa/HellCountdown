@@ -36,10 +36,10 @@ School days run on a timetable of oddly spaced bells (08:15, 09:00, 09:55, 10:50
 | 1 | OLED SCL |
 | 2 | OLED SDA |
 | 4 | PCF8563 INT (10 kOhm pull-up) |
-| 5 | PCF8563 SCL |
-| 6 | PCF8563 SDA |
-| 12 | Left button (SW3), internal pull-up |
-| 13 | Right button (SW2), internal pull-up |
+| 5 | PCF8563 SDA |
+| 6 | PCF8563 SCL |
+| 7 | Left button (SW3), internal pull-up |
+| 8 | Right button (SW2), internal pull-up |
 
 ## Configure and install
 
